@@ -1,7 +1,7 @@
 The design write/read from 4 32-bit registers:
 
 
-<img width="495" height="371" alt="Screenshot (625)" src="https://github.com/user-attachments/assets/3d16129e-c7c3-4611-8917-ae5d6106ea32" />
+<img width="250" height="190" alt="Screenshot (625)" src="https://github.com/user-attachments/assets/3d16129e-c7c3-4611-8917-ae5d6106ea32" />
 
 
 The testbench sends 20 transfer to the DUT:
